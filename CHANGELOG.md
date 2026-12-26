@@ -26,6 +26,8 @@ Template for each release. Keep the headings in this order and leave out the emp
 ### Added
 
 - Examples: `examples/subagent-handoff` uses hooks and one script with no dependencies to save Claude Code and Codex subagent reports in one Space and pass them to the next subagent. `examples/langgraph-to-openai-agents` hands work from a LangGraph agent to an OpenAI Agents SDK agent and sends the plan back when the research it was based on changes. Neither needs an engine or a key to try.
+- `benchmarks/`: a LoCoMo harness that measures, over the public API and without a model key, how much of the gold
+  evidence reaches the context pack, with tokens and latency, and names the questions that lost evidence between two runs.
 
 ### Changed
 

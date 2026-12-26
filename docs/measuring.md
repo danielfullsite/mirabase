@@ -14,6 +14,12 @@ How we measure Mirabase. Results that meet this method go under "Results" below.
    rerun it and check any single answer.
 5. **Nothing removed quietly.** Questions left out are listed with the reason.
 
+## The harness
+
+`node benchmarks/run.mjs locomo --mode retrieval` measures evidence recall, tokens and latency against any running
+Mirabase and writes the per-question outputs; `node benchmarks/compare.mjs` names the questions that got worse between
+two runs. See [benchmarks/README.md](../benchmarks/README.md).
+
 ## Result template
 
 Copy this block for each result.

@@ -1,0 +1,278 @@
+[
+ {
+  "sample_id": "syn-1",
+  "conversation": {
+   "speaker_a": "Ines",
+   "speaker_b": "Marcus",
+   "session_1_date_time": "9:15 am on 3 March, 2025",
+   "session_1": [
+    {
+     "speaker": "Ines",
+     "dia_id": "D1:1",
+     "text": "Morning Marcus! I finally signed the lease on the pottery studio."
+    },
+    {
+     "speaker": "Marcus",
+     "dia_id": "D1:2",
+     "text": "Congratulations! Which street is it on?"
+    },
+    {
+     "speaker": "Ines",
+     "dia_id": "D1:3",
+     "text": "Harbour Lane, right behind the old fish market."
+    },
+    {
+     "speaker": "Marcus",
+     "dia_id": "D1:4",
+     "text": "Lovely. When do you open?"
+    },
+    {
+     "speaker": "Ines",
+     "dia_id": "D1:5",
+     "text": "The first class is on the 12th of April."
+    }
+   ],
+   "session_2_date_time": "6:40 pm on 21 March, 2025",
+   "session_2": [
+    {
+     "speaker": "Ines",
+     "dia_id": "D2:1",
+     "text": "The kiln arrived today, but the electrician says the wiring is too weak for it."
+    },
+    {
+     "speaker": "Marcus",
+     "dia_id": "D2:2",
+     "text": "Oh no. What will that cost you?"
+    },
+    {
+     "speaker": "Ines",
+     "dia_id": "D2:3",
+     "text": "About 1,800 euros, and it moves the opening by two weeks."
+    },
+    {
+     "speaker": "Marcus",
+     "dia_id": "D2:4",
+     "text": "I can lend you my small kiln until then."
+    },
+    {
+     "speaker": "Ines",
+     "dia_id": "D2:5",
+     "text": "You are a lifesaver, thank you!"
+    }
+   ],
+   "session_3_date_time": "8:05 pm on 27 April, 2025",
+   "session_3": [
+    {
+     "speaker": "Ines",
+     "dia_id": "D3:1",
+     "text": "We opened yesterday! Eleven people came to the first class."
+    },
+    {
+     "speaker": "Marcus",
+     "dia_id": "D3:2",
+     "text": "Fantastic. Did my kiln behave?"
+    },
+    {
+     "speaker": "Ines",
+     "dia_id": "D3:3",
+     "text": "It cracked one bowl, everything else survived."
+    },
+    {
+     "speaker": "Marcus",
+     "dia_id": "D3:4",
+     "text": "My sister Paula wants to join on Thursdays."
+    },
+    {
+     "speaker": "Ines",
+     "dia_id": "D3:5",
+     "text": "Tell Paula there is one place left."
+    }
+   ]
+  },
+  "qa": [
+   {
+    "question": "Where is Ines's pottery studio?",
+    "answer": "Harbour Lane",
+    "evidence": [
+     "D1:3"
+    ],
+    "category": 4
+   },
+   {
+    "question": "How much does the wiring repair cost?",
+    "answer": "About 1,800 euros",
+    "evidence": [
+     "D2:3"
+    ],
+    "category": 4
+   },
+   {
+    "question": "Why did the studio open later than planned, and who helped meanwhile?",
+    "answer": "The wiring was too weak for the kiln; Marcus lent a small one",
+    "evidence": [
+     "D2:1",
+     "D2:4"
+    ],
+    "category": 1
+   },
+   {
+    "question": "On which date did the pottery studio open?",
+    "answer": "26 April 2025",
+    "evidence": [
+     "D3:1"
+    ],
+    "category": 2
+   },
+   {
+    "question": "Who is Marcus's sister?",
+    "answer": "Paula",
+    "evidence": [
+     "D3:4"
+    ],
+    "category": 4
+   },
+   {
+    "question": "What did Ines regret buying?",
+    "answer": "Not mentioned",
+    "evidence": [
+     "D2:1"
+    ],
+    "category": 5
+   }
+  ]
+ },
+ {
+  "sample_id": "syn-2",
+  "conversation": {
+   "speaker_a": "Tomas",
+   "speaker_b": "Leila",
+   "session_1_date_time": "7:30 am on 10 June, 2025",
+   "session_1": [
+    {
+     "speaker": "Tomas",
+     "dia_id": "D1:1",
+     "text": "I start the new job at the bakery on Monday."
+    },
+    {
+     "speaker": "Leila",
+     "dia_id": "D1:2",
+     "text": "So you left the bank for good?"
+    },
+    {
+     "speaker": "Tomas",
+     "dia_id": "D1:3",
+     "text": "Yes, eight years were enough."
+    },
+    {
+     "speaker": "Leila",
+     "dia_id": "D1:4",
+     "text": "Will you still have time for the choir?"
+    },
+    {
+     "speaker": "Tomas",
+     "dia_id": "D1:5",
+     "text": "Only on Wednesdays, the bakery starts at four in the morning."
+    }
+   ],
+   "session_2_date_time": "9:00 pm on 2 July, 2025",
+   "session_2": [
+    {
+     "speaker": "Tomas",
+     "dia_id": "D2:1",
+     "text": "My rye bread won second prize at the town fair."
+    },
+    {
+     "speaker": "Leila",
+     "dia_id": "D2:2",
+     "text": "Wow! Who came first?"
+    },
+    {
+     "speaker": "Tomas",
+     "dia_id": "D2:3",
+     "text": "An 80-year-old baker called Ottilie. She offered to teach me."
+    },
+    {
+     "speaker": "Leila",
+     "dia_id": "D2:4",
+     "text": "You should say yes."
+    },
+    {
+     "speaker": "Tomas",
+     "dia_id": "D2:5",
+     "text": "I did, we start on Saturday."
+    }
+   ],
+   "session_3_date_time": "5:20 pm on 15 August, 2025",
+   "session_3": [
+    {
+     "speaker": "Tomas",
+     "dia_id": "D3:1",
+     "text": "I am allergic to hazelnuts, it turns out. Found out the hard way at work."
+    },
+    {
+     "speaker": "Leila",
+     "dia_id": "D3:2",
+     "text": "Are you all right?"
+    },
+    {
+     "speaker": "Tomas",
+     "dia_id": "D3:3",
+     "text": "Yes, but I had to stop making the nut cake."
+    },
+    {
+     "speaker": "Leila",
+     "dia_id": "D3:4",
+     "text": "Did Ottilie have an idea?"
+    },
+    {
+     "speaker": "Tomas",
+     "dia_id": "D3:5",
+     "text": "She uses roasted sunflower seeds instead."
+    }
+   ]
+  },
+  "qa": [
+   {
+    "question": "Where did Tomas work before the bakery?",
+    "answer": "At a bank, for eight years",
+    "evidence": [
+     "D1:2",
+     "D1:3"
+    ],
+    "category": 1
+   },
+   {
+    "question": "On which day can Tomas still sing in the choir?",
+    "answer": "Wednesday",
+    "evidence": [
+     "D1:5"
+    ],
+    "category": 4
+   },
+   {
+    "question": "Who won the first prize at the town fair?",
+    "answer": "Ottilie",
+    "evidence": [
+     "D2:3"
+    ],
+    "category": 4
+   },
+   {
+    "question": "What does Tomas have to avoid?",
+    "answer": "Hazelnuts",
+    "evidence": [
+     "D3:1"
+    ],
+    "category": 4
+   },
+   {
+    "question": "What can replace the nuts in the cake?",
+    "answer": "Roasted sunflower seeds",
+    "evidence": [
+     "D3:5"
+    ],
+    "category": 3
+   }
+  ]
+ }
+]

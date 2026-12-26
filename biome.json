@@ -16,6 +16,7 @@
       "!!**/public",
       "!!**/generated",
       "!!**/vendor",
+      "!!benchmarks/data",
       "!**/*.d.ts"
     ]
   },

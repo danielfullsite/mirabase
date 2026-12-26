@@ -35,6 +35,8 @@ jobs:
         run: pnpm lint
       - name: Quality check tests
         run: node --test scripts/quality/*.test.mjs
+      - name: Benchmark harness tests (made-up conversations, no service)
+        run: node --test benchmarks/*.test.mjs
       - name: Alert rules parse, fire for what they stand for and stay quiet otherwise
         run: |
           docker run --rm --network none -v "$PWD/deploy/monitoring/prometheus:/rules:ro" -w /rules/tests --entrypoint promtool \
